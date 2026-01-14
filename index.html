@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AyushiDev | Full Stack Engineer</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="nav">
+      <div class="container nav__container">
+        <a href="#" class="nav__logo"
+          >AYUSHI<span>.</span></a
+        >
+
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">Work</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle Dark Mode"
+        >
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+      <div class="div container hero__wrapper"> <!-- Added container util class -->
+        <div class="hero__content reveal active">
+          <span class="section-subtitle">Hello World</span>
+          <h1 class="hero__title">
+            Building <span class="text-gradient">Digital</span> <br />
+            Experiences
+          </h1>
+          <h2 class="hero__subtitle">
+            I am a&nbsp;
+            <span class="typewrite" data-period="2000" data-type='["Full Stack Developer", "UI/UX Enthusiast", "Code Architect"]'>
+              <span class="wrap"></span>
+            </span>
+            <span class="hero__cursor"></span>
+          </h2>
+          <p class="hero__desc" style="color: var(--clr-text-muted); max-width: 500px; margin-bottom: 2rem; font-size: 1.1rem;">
+            Architecting scalable web solutions with a focus on performance, 
+            accessibility, and user-centric design.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal active">
+           <!-- Abstract Shapes handled by CSS -->
+          <div class="hero__shape hero__shape--1"></div>
+          <div class="hero__shape hero__shape--2"></div>
+          <!-- Optional: 3D Illustration could go here -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Portfolio</span>
+            <h2 class="section-title">Selected Works</h2>
+        </div>
+        <div class="projects__grid" id="projects-grid">
+            <!-- Dynamic Content -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container contact__container">
+        <div class="contact__info reveal">
+          <span class="section-subtitle">Get in Touch</span>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem">Let's Talk</h2>
+          <p class="contact__desc" style="color: var(--clr-text-muted); margin-bottom: 2rem;">
+            Have a project in mind? Fill out the form or send me an email
+            directly. I'm always open to discussing new opportunities.
+          </p>
+          <ul class="contact__details">
+            <li><i class="fas fa-envelope"></i> hello@ayushidev.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> San Francisco, CA</li>
+            <li><i class="fab fa-github"></i> github.com/ayushi</li>
+            <li><i class="fab fa-linkedin"></i> linkedin.com/in/ayushi</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate style="transition-delay: 0.2s">
+          <div class="form__group">
+            <input
+              type="text"
+              id="name"
+              class="form__input"
+              placeholder=" "
+            />
+            <label for="name" class="form__label">Name</label>
+          </div>
+
+          <div class="form__group">
+            <input
+              type="email"
+              id="email"
+              class="form__input"
+              placeholder=" "
+            />
+             <label for="email" class="form__label">Email</label>
+          </div>
+
+          <div class="form__group">
+            <textarea
+              id="message"
+              class="form__input form__input--textarea"
+              placeholder=" "
+            ></textarea>
+            <label for="message" class="form__label">Message</label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" style="width: 100%">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 2rem 0; text-align: center; border-top: 1px solid var(--clr-border); margin-top: 4rem;">
+        <p style="color: var(--clr-text-muted); font-size: 0.9rem;">&copy; 2026 AyushiDev. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/theme-switcher.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
